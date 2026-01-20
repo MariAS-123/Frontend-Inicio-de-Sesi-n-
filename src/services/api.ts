@@ -30,7 +30,6 @@ api.interceptors.request.use(
     (config) => {
         const token = localStorage.getItem('access_token')
         if(token){
-            // CORREGIDO: Usar backticks (`) en lugar de comillas simples (')
             config.headers.Authorization = `Bearer ${token}`
         }
         return config
